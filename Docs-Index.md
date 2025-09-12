@@ -54,7 +54,7 @@ Central index of live docs and sprint-specific copies. Expand the sprint you wan
 ---
 
 ## Notes & conventions
-- **Latest Docs** should always point to the most up-to-date living documents (Drive links here).  
-- **Sprint copies** are snapshots of the docs at the end of each sprint (kept for traceability).  
-- If you update a living doc, update the Drive copy and optionally push a sprint snapshot to `feature/documentation/Documentation/`.
+- **Latest Docs** should always point to the most up-to-date living documents.  
+- **Sprint copies** are snapshots of the docs at the end of each sprint/demo submission (kept for traceability).  
+
 
