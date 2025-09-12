@@ -18,8 +18,6 @@
 ![Stars](https://img.shields.io/github/stars/COS301-SE-2025/DevX360?style=social)
 ![Watchers](https://img.shields.io/github/watchers/COS301-SE-2025/DevX360?style=social)
 
-![License](https://img.shields.io/github/license/COS301-SE-2025/DevX360)
-
 
 ## 🚀 Project Overview
 
