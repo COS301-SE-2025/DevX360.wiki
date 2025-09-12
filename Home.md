@@ -1,10 +1,25 @@
 # DevX360: AI-Powered DevOps Analytics Platform
 
 ![Top Language](https://img.shields.io/github/languages/top/COS301-SE-2025/DevX360)
-![Commit Activity](https://img.shields.io/github/commit-activity/m/COS301-SE-2025/DevX360)
+![Languages Count](https://img.shields.io/github/languages/count/COS301-SE-2025/DevX360)
+![Code Size](https://img.shields.io/github/languages/code-size/COS301-SE-2025/DevX360)
 ![Repo Size](https://img.shields.io/github/repo-size/COS301-SE-2025/DevX360)
-![Open Issues](https://img.shields.io/github/issues/COS301-SE-2025/DevX360)
+
+![Commit Activity](https://img.shields.io/github/commit-activity/m/COS301-SE-2025/DevX360)
 ![Last Commit](https://img.shields.io/github/last-commit/COS301-SE-2025/DevX360)
+
+![Open Issues](https://img.shields.io/github/issues/COS301-SE-2025/DevX360)
+![Closed Issues](https://img.shields.io/github/issues-closed/COS301-SE-2025/DevX360)
+![Open PRs](https://img.shields.io/github/issues-pr/COS301-SE-2025/DevX360)
+![Closed PRs](https://img.shields.io/github/issues-pr-closed/COS301-SE-2025/DevX360)
+
+![Contributors](https://img.shields.io/github/contributors/COS301-SE-2025/DevX360)
+![Forks](https://img.shields.io/github/forks/COS301-SE-2025/DevX360?style=social)
+![Stars](https://img.shields.io/github/stars/COS301-SE-2025/DevX360?style=social)
+![Watchers](https://img.shields.io/github/watchers/COS301-SE-2025/DevX360?style=social)
+
+![License](https://img.shields.io/github/license/COS301-SE-2025/DevX360)
+
 
 ## 🚀 Project Overview
 
