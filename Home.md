@@ -19,7 +19,7 @@
 ![Watchers](https://img.shields.io/github/watchers/COS301-SE-2025/DevX360?style=social)
 
 
-## 🚀 Project Overview
+## Project Overview
 
 **DevX360** turns DORA metrics (Deployment Frequency, Lead Time for Changes, Mean Time to Recovery, Change Failure Rate) into actionable intelligence for engineering teams. It combines data ingestion from GitHub, local and cloud LLMs for analysis, and interactive dashboards for visualization.
 
@@ -30,14 +30,14 @@
 
 ---
 
-## 🔗 Quick links
+## Quick links
 - [Getting Started (how to run)](https://github.com/COS301-SE-2025/DevX360/tree/feature/frontend)  
 - [Documentation Index (Latest & Sprints)](Docs-Index)  
 - [Project Board](https://github.com/COS301-SE-2025/DevX360/projects?query=is%3Aopen)
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 - **Frontend:** React + TailwindCSS  
 - **Backend:** Node.js / Express  
 - **Database:** MongoDB  
@@ -46,7 +46,7 @@
 
 ---
 
-## 👥 Team DOSKS
+## Team DOSKS
 
 We are final-year Computer Science students at the University of Pretoria working on this capstone project.
 
