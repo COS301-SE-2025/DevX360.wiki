@@ -57,7 +57,7 @@
 
 We are final-year Computer Science students at the University of Pretoria working on this capstone project.
 
-- Sipho Sehlapelo — Project Manager, UI Engineer  
+- [Sipho Sehlapelo](https://www.linkedin.com/in/sipho-sehlapelo-769155356/) — Project Manager, UI Engineer  
 - Sibusiso Mngomezulu — Backend / Data Engineer  
 - Kelsey Hamann — Backend / Integration Engineer / Architect  
 - David Musa-Alsien — Documentation Specialist, Testing Engineer  
