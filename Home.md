@@ -31,7 +31,7 @@
 ---
 
 ## 🔗 Quick links
-- [Getting Started (how to run)](Getting-Started)  
+- [Getting Started (how to run)](https://github.com/COS301-SE-2025/DevX360/tree/feature/frontend)  
 - [Documentation Index (Latest & Sprints)](Docs-Index)  
 - [Project Board](https://github.com/COS301-SE-2025/DevX360/projects?query=is%3Aopen)
 
