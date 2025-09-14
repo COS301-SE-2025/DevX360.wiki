@@ -17,6 +17,7 @@
 ![Forks](https://img.shields.io/github/forks/COS301-SE-2025/DevX360?style=social)
 ![Stars](https://img.shields.io/github/stars/COS301-SE-2025/DevX360?style=social)
 ![Watchers](https://img.shields.io/github/watchers/COS301-SE-2025/DevX360?style=social)
+![Linting](https://img.shields.io/github/workflow/status/COS301-SE-2025/DevX360/Lint)
 
 
 ## Project Overview
