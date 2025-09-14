@@ -52,7 +52,7 @@ We are final-year Computer Science students at the University of Pretoria workin
 
 - Sipho Sehlapelo — Project Manager, UI Engineer  
 - Sibusiso Mngomezulu — Backend / Data Engineer  
-- Kelsey Hamann — Integration Engineer / Architect  
+- Kelsey Hamann — Backend / Integration Engineer / Architect  
 - David Musa-Alsien — Documentation Specialist, Testing Engineer  
 - Lwando Msindo — Frontend / UI Engineer
 
