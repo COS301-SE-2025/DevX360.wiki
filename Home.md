@@ -46,7 +46,13 @@
 - **Visualization:** Recharts, D3.js 
 
 ---
+## Key Features
+- Automated DORA metric collection from GitHub repos  
+- Interactive dashboards with real-time updates  
+- AI-driven insights and recommendations for engineering teams  
+- Exportable reports and historical trend analysis 
 
+---
 ## Team DOSKS
 
 We are final-year Computer Science students at the University of Pretoria working on this capstone project.
