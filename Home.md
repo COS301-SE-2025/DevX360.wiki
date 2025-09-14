@@ -37,6 +37,15 @@
 
 ---
 
+## 🛠 Tech Stack
+- **Frontend:** React + TailwindCSS  
+- **Backend:** Node.js / Express  
+- **Database:** MongoDB  
+- **AI/LLMs:** OpenAI, Local Models  
+- **Visualization:** Recharts, D3.js 
+
+---
+
 ## 👥 Team DOSKS
 
 We are final-year Computer Science students at the University of Pretoria working on this capstone project.
