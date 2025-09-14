@@ -21,7 +21,7 @@
 
 ## Project Overview
 
-**DevX360** turns DORA metrics (Deployment Frequency, Lead Time for Changes, Mean Time to Recovery, Change Failure Rate) into actionable intelligence for engineering teams. It combines data ingestion from GitHub, local and cloud LLMs for analysis, and interactive dashboards for visualization.
+**DevX360** turns DORA metrics (Deployment Frequency, Lead Time for Changes, Mean Time to Recovery, Change Failure Rate) into actionable intelligence for engineering teams. It combines data ingestion from GitHub, cloud LLMs for analysis, and interactive dashboards for visualization.
 
 **Primary goals**
 - Automate metric collection and reporting
@@ -41,7 +41,7 @@
 - **Frontend:** React + TailwindCSS  
 - **Backend:** Node.js / Express  
 - **Database:** MongoDB  
-- **AI/LLMs:** OpenAI, Local Models  
+- **AI/LLMs:** OpenAI  
 - **Visualization:** Recharts, D3.js 
 
 ---
