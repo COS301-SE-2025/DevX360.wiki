@@ -53,6 +53,13 @@ Central index of live docs and sprint-specific copies. Expand the sprint you wan
 
 ---
 
+<details>
+<summary><strong>👨‍🍳 Sprint 4 Docs</strong></summary>
+
+- [Project Planning and Role Allocation](github.com/COS301-SE-2025/DevX360/blob/main/Documentation%20V4/Project%20Planning%20and%20Role%20Allocation%20V4.pdf)   
+
+</details>
+
 ## Notes & conventions
 - **Latest Docs** should always point to the most up-to-date living documents.  
 - **Sprint copies** are snapshots of the docs at the end of each sprint/demo submission (kept for traceability).  
