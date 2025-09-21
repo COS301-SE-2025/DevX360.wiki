@@ -59,3 +59,11 @@ Collections currently used:
 ---
 
 This schema allows **historical trend analysis** and keeps the backend extensible for new metrics or AI features.  
+
+## ⚠️ Troubleshooting
+
+- **MongoDB not connecting** → Check `MONGO_URI` in `.env`.  
+- **GitHub API rate limit hit** → Use a personal access token.  
+- **OpenAI insights not working** → Verify `OPENAI_API_KEY`.  
+- **Port already in use** → Change `PORT` in `.env`.  
+
