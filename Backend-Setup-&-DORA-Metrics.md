@@ -26,3 +26,36 @@ npm install
 
 # Run in dev mode
 npm run dev
+
+---
+
+## 📂 Database Schema (MongoDB)
+
+The backend uses **MongoDB** to persist metric snapshots and project data.  
+Collections currently used:
+
+1. **users**  
+   - Stores authentication info (if enabled in future).  
+   - Fields: `userId`, `email`, `githubUsername`
+
+2. **repositories**  
+   - Tracks connected GitHub repos.  
+   - Fields: `repoId`, `name`, `owner`, `lastSynced`
+
+3. **metrics**  
+   - Stores calculated DORA metrics over time.  
+   - Fields:  
+     - `repoId` (linked to repositories)  
+     - `deploymentFrequency`  
+     - `leadTime`  
+     - `meanTimeToRecovery`  
+     - `changeFailureRate`  
+     - `timestamp`
+
+4. **insights**  
+   - AI-generated recommendations based on metric trends.  
+   - Fields: `repoId`, `summary`, `recommendations`, `createdAt`
+
+---
+
+This schema allows **historical trend analysis** and keeps the backend extensible for new metrics or AI features.  
