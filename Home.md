@@ -59,7 +59,7 @@ We are final-year Computer Science students at the University of Pretoria workin
 
 - [Sipho Sehlapelo](https://www.linkedin.com/in/sipho-sehlapelo-769155356/) — Project Manager, UI Engineer  
 - [Sibusiso Mngomezulu](https://www.linkedin.com/in/sibusiso-mngomezulu-/) — Backend / Data Engineer  
-- [Kelsey Hamann](https://www.linkedin.com/in/kelsey-d-hamann/) — Backend / Integration Engineer / Architect  
+- [Kelsey Hamann](https://www.linkedin.com/in/kelsey-d-hamann/) — Backend / Integration Engineer / Architect / Data Engineer
 - [David Musa-Alsien](https://www.linkedin.com/in/d-m-a-381700356/) — Documentation Specialist, Testing Engineer  
 - [Lwando Msindo](https://www.linkedin.com/in/lwando-msindo-0220722b5/) — Frontend / UI Engineer
 
