@@ -11,8 +11,3 @@ The frontend is built with **React + Vite**, styled with **TailwindCSS**, and us
 - Node.js (v18+)
 - npm or yarn
 - Backend server running 
-
-### 2. Installation
-```bash
-# Clone repository
-git clone https://github.com/COS301-SE-2025/DevX360.git
