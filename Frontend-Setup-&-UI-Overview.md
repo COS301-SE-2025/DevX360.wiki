@@ -16,4 +16,3 @@ The frontend is built with **React + Vite**, styled with **TailwindCSS**, and us
 ```bash
 # Clone repository
 git clone https://github.com/COS301-SE-2025/DevX360.git
-cd DevX360/frontend
