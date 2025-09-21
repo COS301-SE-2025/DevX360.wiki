@@ -49,7 +49,6 @@
 ## Key Features
 - Automated DORA metric collection from GitHub repos  
 - AI-driven insights and recommendations for engineering teams  
-- Exportable reports and historical trend analysis 
 
 ---
 ## Team DOSKS
