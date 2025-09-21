@@ -48,7 +48,6 @@
 ---
 ## Key Features
 - Automated DORA metric collection from GitHub repos  
-- Interactive dashboards with real-time updates  
 - AI-driven insights and recommendations for engineering teams  
 - Exportable reports and historical trend analysis 
 
