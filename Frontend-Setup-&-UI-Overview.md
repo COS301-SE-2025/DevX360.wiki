@@ -13,8 +13,14 @@ The frontend is built with **React + Vite**, styled with **TailwindCSS**, and us
 - Backend server running 
 
 ---
-### 2. Component Breakdown
+## Technical Architecture Sections
+### 1. Component Breakdown
 - Authentication Components - Login, Register, Profile management components and their props
 - Team Management Components - Team creation, joining, member management UI components
 - DORA Dashboard Components - Specific chart components, metric cards, data visualization structure
 - RBAC Implementation - How role-based access control is handled in the frontend (Creator vs Member views)
+---
+### 3. Routing & Navigation
+- Route Structure - All application routes and their corresponding components
+- Protected Routes - How authentication and role-based routing works
+- Sidebar Navigation - Dynamic menu rendering based on user permissions
