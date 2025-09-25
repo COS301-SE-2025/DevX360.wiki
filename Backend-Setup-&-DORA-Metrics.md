@@ -1,7 +1,6 @@
 # Backend Setup & DORA Metrics
 
 This page explains how to set up the backend of **DevX360** and how DORA metrics are collected and processed.  
-Author: **Sibusiso Mngomezulu** (Backend / Data Engineer)
 
 ---
 
