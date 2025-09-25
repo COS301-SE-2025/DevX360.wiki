@@ -1,5 +1,4 @@
 This page explains how to set up the frontend of **DevX360** and how DORA metrics are visualized.  
-Author: **Sipho Sehlapelo** (Frontend Engineer)
 
 ---
 
