@@ -67,6 +67,8 @@ Central index of live docs and sprint-specific copies. Expand the sprint you wan
 
 </details>
 
+---
+
 ## Notes & conventions
 - **Latest Docs** should always point to the most up-to-date living documents.  
 - **Sprint copies** are snapshots of the docs at the end of each sprint/demo submission (kept for traceability).  
