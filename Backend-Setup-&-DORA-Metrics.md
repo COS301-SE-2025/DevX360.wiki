@@ -79,3 +79,10 @@ This schema allows **historical trend analysis** and keeps the backend extensibl
 ```bash
 curl http://localhost:5000/api/metrics
 
+
+##  Future Improvements
+- Add authentication & multi-team support  
+- Add more metrics (e.g., PR Review Time, Issue Cycle Time)  
+- Enhance logging & monitoring (Winston, Prometheus)  
+- Improve error handling and retry logic for GitHub API rate limits  
+
