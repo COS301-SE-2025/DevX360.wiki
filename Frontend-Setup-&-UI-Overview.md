@@ -25,8 +25,8 @@ The frontend is built with **React + Vite**, styled with **TailwindCSS**, and us
 - Sidebar Navigation - Dynamic menu rendering based on user permissions
 ---
 ### 3. State Management
--User Authentication State - How login/logout state is managed
--Team Data Management - How team information and switching between teams works
--Metrics Data Flow - How DORA metrics are fetched, cached, and updated
--Theme Management - Light/dark mode implementation
+- User Authentication State - How login/logout state is managed
+- Team Data Management - How team information and switching between teams works
+- Metrics Data Flow - How DORA metrics are fetched, cached, and updated
+- Theme Management - Light/dark mode implementation
 
