@@ -23,3 +23,9 @@ The frontend is built with **React + Vite**, styled with **TailwindCSS**, and us
 - Route Structure - All application routes and their corresponding components
 - Protected Routes - How authentication and role-based routing works
 - Sidebar Navigation - Dynamic menu rendering based on user permissions
+
+### 4. State Management
+-User Authentication State - How login/logout state is managed
+-Team Data Management - How team information and switching between teams works
+-Metrics Data Flow - How DORA metrics are fetched, cached, and updated
+-Theme Management - Light/dark mode implementation
